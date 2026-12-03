@@ -10,22 +10,22 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. TEODOR MIHALI, NR.64, CLĂDIREA UNITED BUSINESS CENTER RIVIERA, ET.6 |
 | Website | [https://www.kingfisher.com](https://www.kingfisher.com) |
 | Careers | [https://careers.kingfisher.com/job-search](https://careers.kingfisher.com/job-search) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-02T01:54:48.767Z_
-
-### Principal Software Engineer
-
-- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/principal-software-engineer/2026-166961](https://careers.kingfisher.com/job/cluj/digital-it/principal-software-engineer/2026-166961)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
+_Generated: 2026-12-03T06:51:08.595Z_
 
 ### Mobile Quality Engineer (Junior)
 
 - **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/mobile-quality-engineer-junior/2026-166533](https://careers.kingfisher.com/job/cluj/digital-it/mobile-quality-engineer-junior/2026-166533)
+- **Work Mode:** on-site
+- **Location:** România
+- **Status:** scraped
+
+### Principal Data Engineer
+
+- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/principal-data-engineer/2026-152049](https://careers.kingfisher.com/job/cluj/digital-it/principal-data-engineer/2026-152049)
 - **Work Mode:** on-site
 - **Location:** România
 - **Status:** scraped
@@ -44,16 +44,16 @@ _Generated: 2026-12-02T01:54:48.767Z_
 - **Location:** România
 - **Status:** scraped
 
-### Data Modeler – Data Warehouse
+### Principal Software Engineer
 
-- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/data-modeler-data-warehouse/2026-152879](https://careers.kingfisher.com/job/cluj/digital-it/data-modeler-data-warehouse/2026-152879)
+- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/principal-software-engineer/2026-166961](https://careers.kingfisher.com/job/cluj/digital-it/principal-software-engineer/2026-166961)
 - **Work Mode:** on-site
 - **Location:** România
 - **Status:** scraped
 
-### Principal Data Engineer
+### Data Modeler – Data Warehouse
 
-- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/principal-data-engineer/2026-152049](https://careers.kingfisher.com/job/cluj/digital-it/principal-data-engineer/2026-152049)
+- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/data-modeler-data-warehouse/2026-152879](https://careers.kingfisher.com/job/cluj/digital-it/data-modeler-data-warehouse/2026-152879)
 - **Work Mode:** on-site
 - **Location:** România
 - **Status:** scraped
