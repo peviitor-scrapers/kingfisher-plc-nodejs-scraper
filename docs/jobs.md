@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. TEODOR MIHALI, NR.64, CLĂDIREA UNITED BUSINESS CENTER RIVIERA, ET.6 |
 | Website | [https://www.kingfisher.com](https://www.kingfisher.com) |
 | Careers | [https://careers.kingfisher.com/job-search](https://careers.kingfisher.com/job-search) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-05T15:27:46.716Z_
+_Generated: 2026-12-06T15:29:47.438Z_
 
 ### Mobile Quality Engineer (Junior)
 
