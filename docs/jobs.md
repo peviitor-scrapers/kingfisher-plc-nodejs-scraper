@@ -10,11 +10,18 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. TEODOR MIHALI, NR.64, CLĂDIREA UNITED BUSINESS CENTER RIVIERA, ET.6 |
 | Website | [https://www.kingfisher.com](https://www.kingfisher.com) |
 | Careers | [https://careers.kingfisher.com/job-search](https://careers.kingfisher.com/job-search) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (8)
+## Current Job Listings (9)
 
-_Generated: 2026-12-09T20:28:39.086Z_
+_Generated: 2026-12-10T22:18:24.837Z_
+
+### Site Reliability Engineer (Mid-Level)
+
+- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/site-reliability-engineer-mid-level/2026-172241](https://careers.kingfisher.com/job/cluj/digital-it/site-reliability-engineer-mid-level/2026-172241)
+- **Work Mode:** on-site
+- **Location:** România
+- **Status:** scraped
 
 ### Mobile Quality Engineer (Junior)
 
