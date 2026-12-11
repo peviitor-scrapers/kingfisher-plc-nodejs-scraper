@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. TEODOR MIHALI, NR.64, CLĂDIREA UNITED BUSINESS CENTER RIVIERA, ET.6 |
 | Website | [https://www.kingfisher.com](https://www.kingfisher.com) |
 | Careers | [https://careers.kingfisher.com/job-search](https://careers.kingfisher.com/job-search) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (9)
+## Current Job Listings (7)
 
-_Generated: 2026-12-10T22:18:24.837Z_
+_Generated: 2026-12-11T23:11:11.178Z_
 
 ### Site Reliability Engineer (Mid-Level)
 
@@ -26,13 +26,6 @@ _Generated: 2026-12-10T22:18:24.837Z_
 ### Mobile Quality Engineer (Junior)
 
 - **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/mobile-quality-engineer-junior/2026-166533](https://careers.kingfisher.com/job/cluj/digital-it/mobile-quality-engineer-junior/2026-166533)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
-
-### Principal Data Engineer
-
-- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/principal-data-engineer/2026-152049](https://careers.kingfisher.com/job/cluj/digital-it/principal-data-engineer/2026-152049)
 - **Work Mode:** on-site
 - **Location:** România
 - **Status:** scraped
@@ -61,13 +54,6 @@ _Generated: 2026-12-10T22:18:24.837Z_
 ### Data Modeler – Data Warehouse
 
 - **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/data-modeler-data-warehouse/2026-152879](https://careers.kingfisher.com/job/cluj/digital-it/data-modeler-data-warehouse/2026-152879)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
-
-### Data Cloud Engineer
-
-- **URL:** [https://careers.kingfisher.com/job/cluj/digital-it/data-cloud-engineer/2026-135476](https://careers.kingfisher.com/job/cluj/digital-it/data-cloud-engineer/2026-135476)
 - **Work Mode:** on-site
 - **Location:** România
 - **Status:** scraped
