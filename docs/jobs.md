@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. TEODOR MIHALI, NR.64, CLĂDIREA UNITED BUSINESS CENTER RIVIERA, ET.6 |
 | Website | [https://www.kingfisher.com](https://www.kingfisher.com) |
 | Careers | [https://careers.kingfisher.com/job-search](https://careers.kingfisher.com/job-search) |
-| Last Scraped | 2027-01-01 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (7)
 
-_Generated: 2027-01-01T14:47:52.012Z_
+_Generated: 2027-01-02T13:24:44.865Z_
 
 ### Site Reliability Engineer (Mid-Level)
 
